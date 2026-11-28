@@ -1,12 +1,4 @@
 {
   "version": 1,
-  "items": [
-    {
-      "id": "2026-11-28-announcement-1",
-      "date": "2026-11-28",
-      "type": "announcement",
-      "title": "Announcement #1",
-      "body": "Test announcement to measure how long a news post takes to be sent."
-    }
-  ]
+  "items": []
 }
